@@ -16,6 +16,8 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://www.gigwisetax.com/deadlines' },
 }
 
+export const revalidate = 3600
+
 const STATES_DEADLINES = [
   { state: 'Alabama', abbr: 'AL', rate: '5%', q1: 'April 15', q2: 'June 15', q3: 'Sept 15', q4: 'Jan 15', portal: 'myalabamataxes.alabama.gov' },
   { state: 'Alaska', abbr: 'AK', rate: 'No Tax', q1: '—', q2: '—', q3: '—', q4: '—', portal: 'N/A' },
@@ -100,12 +102,12 @@ export default function DeadlinesPage() {
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,1fr)', borderBottom: '1px solid rgba(255,255,255,0.1)' }} className="results-row deadline-quarter-grid">
               {getDeadlineStatus().map((d, i) => (
                 <div key={d.q} className="deadline-quarter-card" style={{ padding: '12px 10px', borderRight: i < 3 ? '1px solid rgba(255,255,255,0.1)' : 'none', background: d.isCurrent ? 'rgba(178,34,52,0.12)' : 'rgba(255,255,255,0.04)', borderLeft: d.isCurrent ? '4px solid #B22234' : 'none', textAlign: 'center' as const }}>
-                  <div className="deadline-upcoming-slot">{d.isCurrent ? <span>UPCOMING</span> : null}</div>
+                  <div className="deadline-upcoming-slot">{d.isCurrent && !d.isPast ? <span>UPCOMING</span> : null}</div>
                   <div className="deadline-quarter-title" style={{ fontSize: 16, fontWeight: 800, color: d.isCurrent ? '#B22234' : 'rgba(255,255,255,0.85)', marginBottom: 3 }}>{d.q} 2026</div>
                   <div className="deadline-quarter-period" style={{ fontSize: 13, color: '#7a9abf', marginBottom: 6 }}>{d.period}</div>
                   <div className="deadline-quarter-date" style={{ fontSize: 18, fontWeight: 900, color: d.isCurrent ? '#B22234' : 'rgba(255,255,255,0.85)', marginBottom: 5 }}>{d.due}</div>
                   <div className="deadline-quarter-actions">
-                    <span className="deadline-days-left" style={{ background: d.isCurrent ? 'rgba(178,34,52,0.2)' : 'rgba(255,255,255,0.08)', color: d.isCurrent ? '#B22234' : 'rgba(255,255,255,0.75)', padding: '4px 10px', borderRadius: 12, fontSize: 14, fontWeight: 700 }}>{d.daysUntil >= 0 ? d.daysUntil : 0} days</span>
+                    <span className="deadline-days-left" style={{ background: d.isCurrent ? 'rgba(178,34,52,0.2)' : 'rgba(255,255,255,0.08)', color: d.isCurrent ? '#B22234' : 'rgba(255,255,255,0.75)', padding: '4px 10px', borderRadius: 12, fontSize: 14, fontWeight: 700 }}>{d.isPast ? 'Passed' : d.daysUntil === 1 ? '1 day' : d.daysUntil + ' days'}</span>
                     <a href={gcalUrl(d.q, d.due)} target="_blank" rel="noopener noreferrer" style={{ ...btnRed, display: 'inline-block', textDecoration: 'none', padding: '12px 16px' }}> + Calendar</a>
                   </div>
                 </div>
