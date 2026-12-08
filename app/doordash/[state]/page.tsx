@@ -126,9 +126,9 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
             </p>
             <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:8,marginBottom:12}}>
               {[
-                {label:'Prop 22 Status',value:'Active',sub:'IC classification maintained',color:'#059669'},
+                {label:'Prop 22 Status',value:'Active',sub:'Applies only if you qualify',color:'#059669'},
                 {label:'State model input',value:stateRateStr,sub:'Simplified, not CA liability',color:'#B22234'},
-                {label:'Prop 22 Benefit',value:'~120%',sub:'Min earnings guarantee',color:'#e8b84b'},
+                {label:'Prop 22 Benefit',value:'120%',sub:'Of min. wage, engaged time only',color:'#e8b84b'},
                 {label:'Healthcare Subsidy',value:'≥15 hrs/wk',sub:'Stipend if eligible',color:'#e8b84b'},
               ].map(s => (
                 <div key={s.label} style={{background:'rgba(255,255,255,0.05)',border:'1px solid rgba(255,255,255,0.1)',borderRadius:4,padding:'10px 14px'}}>
@@ -143,13 +143,13 @@ export default async function StatePage({ params }: { params: Promise<{ state: s
               <li>You remain an <strong style={{color:'#e8b84b'}}>independent contractor</strong> — DoorDash does not withhold taxes</li>
               <li>Earnings guarantee: <strong style={{color:'#e8b84b'}}>120% of the applicable minimum wage</strong> for engaged time, plus an annually adjusted per-engaged-mile amount. Check the <a href="https://www.treasurer.ca.gov/prop-22" rel="nofollow noopener noreferrer" target="_blank" style={{color:'#e8b84b'}}>California State Treasurer&apos;s current rate</a>.</li>
               <li>On $40K net, this estimator returns SE {`$${example40.se.toLocaleString('en-US')}`} and federal {`$${example40.federal.toLocaleString('en-US')}`} = <strong style={{color:'#e8b84b'}}>{`$${example40.total.toLocaleString('en-US')} federal + SE subtotal`}</strong>; California state tax is not modeled or included.</li>
-              <li>AB5 does NOT apply to Prop 22 workers — no W-2, no employer withholding</li>
+              <li>Prop 22 classifies qualifying app-based drivers as independent contractors rather than employees; whether it applies to you depends on your facts. This page is not legal advice.</li>
               <li>Quarterly CA estimated tax due: <strong style={{color:'#e8b84b'}}>Apr 15 (30%), Jun 15 (40%), Jan 15 (30%)</strong> (no payment is due Sep 15)</li>
               <li>Eligible business mileage can affect taxable income; this estimate does not calculate the California state-tax effect.</li>
             </ul>
             <blockquote style={{borderLeft:'3px solid #B22234',padding:'10px 14px',margin:'12px 0 0',background:'rgba(178,34,52,0.05)',borderRadius:'0 4px 4px 0'}}>
-              <p style={{margin:0,fontSize:13,color:'rgba(255,255,255,0.7)',fontStyle:'italic',lineHeight:1.7}}>"App-based drivers who work under Proposition 22 are independent contractors and must pay self-employment tax on net earnings."</p>
-              <cite style={{display:'block',marginTop:6,fontSize:11,color:'#e8b84b',fontStyle:'normal'}}>— <a href="https://www.ftb.ca.gov/file/personal/income-types/gig-economy.html" rel="nofollow" target="_blank" style={{color:'#e8b84b'}}>California FTB — Gig Economy</a></cite>
+              <p style={{margin:0,fontSize:13,color:'rgba(255,255,255,0.7)',lineHeight:1.7}}>The California Franchise Tax Board states that independent contractors earning gig income are considered self-employed and may need to make estimated tax payments.</p>
+              <cite style={{display:'block',marginTop:6,fontSize:11,color:'#e8b84b',fontStyle:'normal'}}>— <a href="https://www.ftb.ca.gov/file/business/industries/gig-economy.html" rel="nofollow" target="_blank" style={{color:'#e8b84b'}}>California FTB — Gig Economy</a></cite>
             </blockquote>
           </div>
         )}
