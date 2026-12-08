@@ -467,3 +467,6 @@ a.cta-link,button.cta-btn{transition:all 0.2s ease;}
   #all-states a { display: flex; align-items: center; min-height: 40px; font-size: 14px !important; }
   p, li { line-height: 1.6; }
 }
+
+.header-calc-link{display:none}
+@media (min-width:640px){.header-calc-link{display:inline}}

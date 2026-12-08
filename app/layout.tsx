@@ -52,7 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode } )
               <span style={{fontSize:16,fontWeight:900,color:"#fff"}}>GigWiseTax<span style={{color:"#e8b84b"}}>.com</span></span>
             </a>
             <div style={{display:"flex",alignItems:"center",gap:10}}>
-              <a href="/calculators" style={{color:"rgba(255,255,255,0.7)",fontSize:13,fontWeight:600,textDecoration:"none",display:"none"}} className="header-calc-link">Calculators</a>
+              <a href="/calculators" style={{color:"rgba(255,255,255,0.7)",fontSize:13,fontWeight:600,textDecoration:"none"}} className="header-calc-link">Calculators</a>
               <a href="/" style={{display:"inline-flex",alignItems:"center",gap:6,background:"#e8b84b",color:"#07111F",fontWeight:800,fontSize:13,padding:"8px 16px",borderRadius:6,textDecoration:"none"}}> Home</a>
             </div>
           </div>

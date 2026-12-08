@@ -25,6 +25,7 @@ export const metadata: Metadata = {
 
 const PLATFORMS = [
   { slug: "doordash", name: "DoorDash", emoji: "", searches: "Free" },
+  { slug: "walmart-spark", name: "Walmart Spark", emoji: "", searches: "Free" },
   { slug: "uber", name: "Uber", emoji: "", searches: "Free" },
   { slug: "etsy", name: "Etsy", emoji: "", searches: "Free" },
   { slug: "onlyfans", name: "OnlyFans", emoji: "", searches: "Free" },
