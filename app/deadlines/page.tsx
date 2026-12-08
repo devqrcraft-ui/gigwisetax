@@ -85,7 +85,7 @@ export default function DeadlinesPage() {
           <ul style={{margin:0,padding:'0 0 0 18px',fontSize:14,lineHeight:1.9,color:'rgba(255,255,255,0.85)'}}>
             <li>2026 federal quarterly deadlines: <strong>Apr 15 · Jun 15 · Sep 15 · Jan 15, 2027</strong></li>
             <li>Required if you expect to owe <strong>$1,000+</strong> in federal taxes after withholding and credits</li>
-            <li>Safe Harbor: pay <strong>100%</strong> of your 2025 tax liability (110% if AGI exceeded $150,000) — no penalty even if you owe more</li>
+            <li>Safe Harbor: pay <strong>100%</strong> of your 2025 tax liability (110% if AGI exceeded $150,000, or $75,000 if married filing separately) — no penalty even if you owe more</li>
             <li>IRS underpayment penalty for 2026 is approximately <strong>{UNDERPAYMENT_PENALTY_RATE_2026}% annualized</strong> on the underpaid amount</li>
             <li>Pay free via <strong>IRS Direct Pay</strong> at directpay.irs.gov — no registration, same-day processing</li>
           </ul>
@@ -127,7 +127,7 @@ export default function DeadlinesPage() {
               For 2026, the underpayment rate is approximately <strong>{UNDERPAYMENT_PENALTY_RATE_2026}% annualized</strong> on the amount owed.
             </p>
             <div style={{ fontSize: 13, color: 'rgba(255,255,255,0.85)', fontWeight: 600 }}>
-              Safe Harbor: Pay at least 100% of your 2025 tax liability (110% if 2025 AGI exceeded $150,000) and avoid penalties entirely — even if you owe more in April.
+              Safe Harbor: Pay at least 100% of your 2025 tax liability (110% if 2025 AGI exceeded $150,000, or $75,000 if married filing separately) and avoid penalties entirely — even if you owe more in April.
             </div>
           </div>
 
