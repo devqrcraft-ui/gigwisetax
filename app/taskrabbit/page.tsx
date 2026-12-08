@@ -149,11 +149,11 @@ export default function PlatformPage({ params }: { params: { platform: string } 
           <div style={{background:'rgba(232,184,75,0.08)',border:'1px solid rgba(232,184,75,0.25)',borderRadius:8,padding:'16px 20px',marginBottom:28}}>
             <div style={{fontWeight:800,color:'#e8b84b',marginBottom:10,fontSize:13}}>✅ KEY TAKEAWAYS</div>
             <ul style={{margin:0,padding:'0 0 0 18px',fontSize:14,lineHeight:1.9,color:'rgba(255,255,255,0.85)'}}>
-          <li dangerouslySetInnerHTML={{__html: 'On <strong>$30,000 net income</strong>, {platform.name} workers owe approximately <strong>$5,417 total tax</strong> in 2026 — $4,239 SE tax + ~$1,178 federal'}}/>
+          <li dangerouslySetInnerHTML={{__html: 'On <strong>$30,000 net income</strong>, ' + platform.name + ' workers owe approximately <strong>$5,417 total tax</strong> in 2026 — $4,239 SE tax + ~$1,178 federal'}}/>
           <li dangerouslySetInnerHTML={{__html: 'Quarterly estimated payment: <strong>$1,354</strong> due April 15, June 15, Sep 15, Jan 15'}}/>
           <li dangerouslySetInnerHTML={{__html: 'IRS mileage rate is <strong>72.5¢/mile through June, 76¢/mile from July 2026</strong> — one of the largest deductions available'}}/>
-          <li dangerouslySetInnerHTML={{__html: '{platform.name} does <strong>not withhold taxes</strong> — you owe 15.3% SE tax on every dollar of net profit'}}/>
-          <li dangerouslySetInnerHTML={{__html: 'Most {platform.name} workers should set aside <strong>25–27%</strong> of gross earnings for taxes'}}/>
+          <li dangerouslySetInnerHTML={{__html: '' + platform.name + ' does <strong>not withhold taxes</strong> — you owe 15.3% SE tax on every dollar of net profit'}}/>
+          <li dangerouslySetInnerHTML={{__html: 'Most ' + platform.name + ' workers should set aside <strong>25–27%</strong> of gross earnings for taxes'}}/>
             </ul>
           </div>
           {/* ANSWER-FIRST GEO BLOCK */}
