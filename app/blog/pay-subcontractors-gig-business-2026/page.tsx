@@ -111,9 +111,12 @@ export default function PaySubcontractorsGuide() {
             <p style={{margin:'0 0 14px', fontSize:14, color:'rgba(255,255,255,0.85)', lineHeight:1.6}}>
               {'If you are paying more than one or two helpers regularly, a dedicated tool beats manual Venmo/Zelle tracking — it keeps a clean record for 1099-NEC time and lets each person choose ACH, check, or wire.'}
             </p>
+            <p style={{margin:'0 0 10px', fontSize:12, color:'rgba(255,255,255,0.7)'}}>
+              {'Affiliate link — we may earn a commission if you sign up, at no extra cost to you.'}
+            </p>
             <a
               href="https://www.awin1.com/cread.php?awinmid=24005&awinaffid=2898033&clickref=pay-subcontractors&ued=https%3A%2F%2Fonlinecheckwriter.com%2Fdirect-deposit%2F"
-              rel="nofollow sponsored"
+              rel="sponsored nofollow noopener noreferrer"
               target="_blank"
               className="cta-btn"
               style={{
@@ -124,9 +127,6 @@ export default function PaySubcontractorsGuide() {
             >
               💳 See How Contractor Direct Deposit Works →
             </a>
-            <p style={{margin:'10px 0 0', fontSize:11, color:'rgba(255,255,255,0.45)'}}>
-              {'Affiliate link — we may earn a commission if you sign up, at no extra cost to you.'}
-            </p>
           </div>
         </section>
 
