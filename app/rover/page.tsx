@@ -152,7 +152,7 @@ export default function PlatformPage({ params }: { params: { platform: string } 
           <li dangerouslySetInnerHTML={{__html: 'On <strong>$30,000 net income</strong>, ' + platform.name + ' workers owe approximately <strong>$5,417 total tax</strong> in 2026 — $4,239 SE tax + ~$1,178 federal'}}/>
           <li dangerouslySetInnerHTML={{__html: 'Quarterly estimated payment: <strong>$1,354</strong> due April 15, June 15, Sep 15, Jan 15'}}/>
           <li dangerouslySetInnerHTML={{__html: 'IRS mileage rate is <strong>72.5¢/mile through June, 76¢/mile from July 2026</strong> — one of the largest deductions available'}}/>
-          <li dangerouslySetInnerHTML={{__html: '' + platform.name + ' does <strong>not withhold taxes</strong> — you owe 15.3% SE tax on every dollar of net profit'}}/>
+          <li dangerouslySetInnerHTML={{__html: '' + platform.name + ' does <strong>not withhold taxes</strong> — you owe 15.3% SE tax on 92.35% of net profit (the Social Security part stops at the annual wage base)'}}/>
           <li dangerouslySetInnerHTML={{__html: 'Most ' + platform.name + ' workers should set aside <strong>25–27%</strong> of gross earnings for taxes'}}/>
             </ul>
           </div>

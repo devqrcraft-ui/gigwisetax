@@ -58,7 +58,7 @@ export default function SCorpGuideBlog() {
             <strong>Quick Summary:</strong> Gig workers earning $60,000+ in net profit can save $3,000–$12,000/year by electing S-Corp status. The strategy reduces self-employment tax (15.3%) on income above a "reasonable salary." Most gig workers never hear about this until it's too late.
           </div>
 
-          <p style={p}>If you're a full-time gig worker earning over $60,000 per year, you're almost certainly overpaying self-employment tax. The SE tax rate is 15.3% — and as a sole proprietor, you pay it on every dollar of net profit. An S-Corp election changes that equation dramatically.</p>
+          <p style={p}>If you're a full-time gig worker earning over $60,000 per year, you're almost certainly overpaying self-employment tax. The SE tax rate is 15.3% — and as a sole proprietor, you pay it on 92.35% of net profit (the Social Security part stops at the annual wage base). An S-Corp election changes that equation dramatically.</p>
 
           <div style={{background:'rgba(232,184,75,0.08)',border:'1px solid rgba(232,184,75,0.25)',borderRadius:8,padding:'16px 20px',marginBottom:28}}>
             <div style={{fontWeight:800,color:'#e8b84b',marginBottom:10,fontSize:13}}>KEY TAKEAWAYS</div>

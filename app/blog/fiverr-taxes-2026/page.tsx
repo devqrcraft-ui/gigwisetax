@@ -79,7 +79,7 @@ export default function Page() {
             How Much Tax Does a Fiverr Seller Pay in 2026?
           </h2>
           <p style={{ fontSize: 14, lineHeight: 1.8, marginBottom: 16 }}>
-            Fiverr pays you as an independent contractor. You owe self-employment tax on every dollar of net profit — no employer withholds taxes for you. The IRS charges 15.3% SE tax: 12.4% for Social Security and 2.9% for Medicare.
+            Fiverr pays you as an independent contractor. You owe self-employment tax on your net profit — no employer withholds taxes for you. The IRS charges 15.3% SE tax: 12.4% for Social Security and 2.9% for Medicare.
           </p>
           <p style={{ fontSize: 14, lineHeight: 1.8, marginBottom: 16 }}>
             SE tax applies to <strong style={{ color: '#e8edf8' }}>92.35% of net profit</strong>, not gross earnings. Net profit is gross income minus legitimate business expenses. You also deduct half of SE tax from gross income when calculating federal income tax.
