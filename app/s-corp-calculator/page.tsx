@@ -39,13 +39,13 @@ export default function SCorpCalculator() {
       <div style={{ textAlign: 'center', marginBottom: 32 }}>
         <div style={{ display: 'inline-block', background: '#B22234', color: '#fff', fontSize: 11, fontWeight: 800, letterSpacing: 1.5, padding: '5px 14px', borderRadius: 20, marginBottom: 14 }}>FREE CALCULATOR</div>
         <h1 style={{ color: '#fff', fontSize: 28, fontWeight: 900, margin: '0 0 10px' }}>S-Corp vs Sole Proprietor</h1>
-        <p style={{ color: 'rgba(255,255,255,.6)', fontSize: 15, margin: 0 }}>See exactly how much you could save by switching to an S-Corporation</p>
+        <p style={{ color: 'rgba(255,255,255,.6)', fontSize: 15, margin: 0 }}>Estimate how much you could save by switching to an S-Corporation. Planning estimate for a single filer: standard deduction, no QBI deduction, no state tax, no Additional Medicare tax, about $2,500 assumed S-Corp costs. Not tax advice.</p>
       </div>
 
       <div style={{ background: 'rgba(232,184,75,.1)', border: '1px solid rgba(232,184,75,.4)', borderRadius: 8, padding: '16px 20px', marginBottom: 24, display: 'flex', gap: 12, alignItems: 'flex-start' }}>
         <span style={{ fontSize: 22, flexShrink: 0 }}></span>
         <p style={{ fontSize: 14, color: 'rgba(255,255,255,.8)', lineHeight: 1.6, margin: 0 }}>
-          <strong style={{ color: '#e8b84b' }}>Did you know?</strong> Gig workers earning $60k+ can save $3,000–$12,000/year in self-employment taxes by electing S-Corp status. Most don't know about this strategy.
+          <strong style={{ color: '#e8b84b' }}>How it works:</strong> An S-Corp owner pays payroll tax on a reasonable salary instead of self-employment tax on all profit. Whether that saves money depends on profit, salary, state taxes and costs; at lower profits it often does not.
         </p>
       </div>
 
@@ -82,7 +82,7 @@ export default function SCorpCalculator() {
             style={inp}
           />
           <p style={{ fontSize: 12, color: 'rgba(255,255,255,0.55)', marginTop: 8, lineHeight: 1.6 }}>
-            IRS requires S-Corp owners to pay themselves a "reasonable salary" — typically 40–60% of profit. The rest is taken as distributions (not subject to 15.3% SE tax).
+            The IRS requires S-Corp owners who work in the business to pay themselves reasonable compensation; what is reasonable depends on the facts. Profit taken as distributions is not subject to payroll tax, but income tax still applies.
           </p>
 
           {income && (
@@ -108,7 +108,7 @@ export default function SCorpCalculator() {
               <div style={{ fontSize: 60, fontWeight: 900, color: '#fff', lineHeight: 1 }}>{fmt(result.savings)}</div>
               <div style={{ fontSize: 14, color: 'rgba(255,255,255,.8)', marginTop: 8 }}>per year (after ~$2,500 compliance costs)</div>
               <div style={{ fontSize: 15, color: '#fff', marginTop: 14, fontWeight: 700 }}>
-                Over 5 years: <span style={{ background: '#0d2340', padding: '2px 10px', borderRadius: 4 }}>{fmt(result.savings * 5)}</span> in tax savings
+                Over 5 years: <span style={{ background: '#0d2340', padding: '2px 10px', borderRadius: 4 }}>{fmt(result.savings * 5)}</span> in estimated savings if income and tax rules stay the same
               </div>
             </>) : (<>
               <div style={{ fontSize: 13, fontWeight: 700, color: 'rgba(255,255,255,0.55)', letterSpacing: 1, marginBottom: 8 }}>S-CORP MAY NOT BE WORTH IT YET</div>
@@ -150,7 +150,7 @@ export default function SCorpCalculator() {
                   'File IRS Form 2553 within 75 days of tax year start',
                   'Set up payroll for your salary (Gusto or ADP — ~$50/mo)',
                   'File Form 1120-S annually with a CPA (~$1,500-2,500/yr)',
-                  'Take remaining profit as distributions — no 15.3% SE tax!',
+                  'Take remaining profit as distributions (no payroll tax on distributions; income tax still applies)',
                 ].map((s, i) => (
                   <div key={i} style={{ display: 'flex', gap: 12, marginBottom: 8, alignItems: 'flex-start' }}>
                     <span style={{ background: '#B22234', color: '#fff', borderRadius: '50%', width: 20, height: 20, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 11, fontWeight: 800, flexShrink: 0, marginTop: 1 }}>{i+1}</span>
