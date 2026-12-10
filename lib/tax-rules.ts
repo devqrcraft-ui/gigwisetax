@@ -101,3 +101,25 @@ export function estimateTaxForStateRounded(gross: number, stateInput: StateTaxIn
 export function mileageRate(date: Date = new Date()): number {
   return date >= new Date(TAX_RULES_2026.mileage.h2Starts) ? TAX_RULES_2026.mileage.h2 : TAX_RULES_2026.mileage.h1
 }
+
+/**
+ * S-Corp vs sole proprietor comparison (single filer, standard deduction, no QBI, no state tax,
+ * no Additional Medicare). Uses the same brackets, standard deduction and Social Security wage base
+ * as estimateTaxRaw. Employer half of payroll tax reduces the pass-through income.
+ */
+export function estimateSCorpComparison(netProfit: number, ownerSalary: number, complianceCost = 2500) {
+  const base = TAX_RULES_2026.ssWageBase
+  const std = TAX_RULES_2026.standardDeduction.single
+  const inc = Math.max(0, netProfit)
+  const seBase = inc * 0.9235
+  const soleSE = Math.min(seBase, base) * 0.124 + seBase * 0.029
+  const soleFed = federalTax(Math.max(0, inc - soleSE / 2 - std))
+  const soleTotal = soleSE + soleFed
+  const sal = Math.min(Math.max(0, ownerSalary), inc)
+  const employer = Math.min(sal, base) * 0.062 + sal * 0.0145
+  const scorpPayroll = employer * 2
+  const scorpFed = federalTax(Math.max(0, inc - employer - std))
+  const scorpTotal = scorpPayroll + scorpFed
+  const savings = soleTotal - scorpTotal - complianceCost
+  return { soleSE, soleFed, soleTotal, scorpPayroll, scorpFed, scorpTotal, scorpCost: complianceCost, savings }
+}

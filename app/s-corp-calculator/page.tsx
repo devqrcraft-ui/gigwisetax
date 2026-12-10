@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import { estimateSCorpComparison } from '@/lib/tax-rules'
 export default function SCorpCalculator() {
   const [income, setIncome] = useState('')
   const [salary, setSalary] = useState('')
@@ -12,15 +13,8 @@ export default function SCorpCalculator() {
   const calculate = () => {
     const inc = parseFloat(income) || 0
     const sal = parseFloat(salary) || Math.min(inc * 0.5, 80000)
-    const soleSE    = inc * 0.9235 * 0.153
-    const soleFed   = (inc - soleSE * 0.5) * 0.22
-    const soleTotal = soleSE + soleFed
-    const scorpPayroll = sal * 0.153
-    const scorpFed     = (inc - sal * 0.5) * 0.22
-    const scorpTotal   = scorpPayroll + scorpFed
-    const scorpCost    = 2500
-    const savings = soleTotal - scorpTotal - scorpCost
-    setResult({ inc, sal, soleSE, soleFed, soleTotal, scorpPayroll, scorpFed, scorpTotal, scorpCost, savings })
+    const r = estimateSCorpComparison(inc, sal)
+    setResult({ inc, sal, ...r })
   }
 
   const bg   = { minHeight: '100vh', background: '#0d1117', padding: '40px 20px' }
