@@ -4,8 +4,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'S-Corp Election for Gig Workers 2025 — Save $3,000–$12,000/yr | GigWiseTax',
-  description: 'How gig workers earning $60k+ can save thousands per year by electing S-Corp status. Step-by-step guide, IRS Form 2553, reasonable salary rules.',
+  title: 'S-Corp Election for Gig Workers | GigWiseTax',
+  description: 'How the S-Corp election works for gig workers, when it can reduce self-employment tax, and what it costs. Step-by-step guide, IRS Form 2553, reasonable salary rules.',
   keywords: 'S-Corp election gig workers, S-Corp vs sole proprietor, gig worker S-Corp savings, IRS Form 2553 guide',
   alternates: { canonical: 'https://www.gigwisetax.com/blog/s-corp-guide-gig-workers' },
 }
@@ -22,8 +22,8 @@ export default function SCorpGuideBlog() {
       <article itemScope itemType="https://schema.org/BlogPosting">
 
       
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gigwisetax.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.gigwisetax.com/blog"},{"@type":"ListItem","position":3,"name":"S-Corp Election for Gig Workers 2025 — Save $3,000–$12,000/yr","item":"https://www.gigwisetax.com/blog/s-corp-guide-gig-workers"}]}` }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BlogPosting","headline":"S-Corp Election for Gig Workers 2025 — Save $3,000–$12,000/yr","description":"How gig workers earning $60k+ can save thousands per year by electing S-Corp status. Step-by-step guide, IRS Form 2553, reasonable salary rules.","url":"https://www.gigwisetax.com/blog/s-corp-guide-gig-workers","datePublished":"2026-01-01","dateModified":"2026-05-12","author":{"@type":"Organization","name":"the GigWiseTax Team","url":"https://www.gigwisetax.com"},"reviewedBy":{"@type":"Organization","name":"the GigWiseTax Team","url":"https://www.gigwisetax.com"},"publisher":{"@type":"Organization","name":"GigWiseTax","url":"https://www.gigwisetax.com"}}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.gigwisetax.com"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.gigwisetax.com/blog"},{"@type":"ListItem","position":3,"name":"S-Corp Election for Gig Workers","item":"https://www.gigwisetax.com/blog/s-corp-guide-gig-workers"}]}` }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"BlogPosting","headline":"S-Corp Election for Gig Workers","description":"How the S-Corp election works for gig workers, when it can reduce self-employment tax, and what it costs. Step-by-step guide, IRS Form 2553, reasonable salary rules.","url":"https://www.gigwisetax.com/blog/s-corp-guide-gig-workers","datePublished":"2026-01-01","dateModified":"2026-05-12","author":{"@type":"Organization","name":"the GigWiseTax Team","url":"https://www.gigwisetax.com"},"reviewedBy":{"@type":"Organization","name":"the GigWiseTax Team","url":"https://www.gigwisetax.com"},"publisher":{"@type":"Organization","name":"GigWiseTax","url":"https://www.gigwisetax.com"}}` }} />
       <div style={{ background: 'linear-gradient(135deg,#1e2d5a,#07111F)', borderBottom: '3px solid #B22234', padding: '40px 20px 32px' }}>
         <div style={{ maxWidth: 780, margin: '0 auto' }}>
           <nav style={{ fontSize: 12, color: 'rgba(255,255,255,.4)', marginBottom: 16 }}>
@@ -39,31 +39,31 @@ export default function SCorpGuideBlog() {
             ))}
           </div>
           <h1 style={{ fontSize: 'clamp(22px,5vw,24px)', fontWeight: 900, color: '#fff', margin: '0 0 14px', lineHeight: 1.2 }}>
-            S-Corp Election for Gig Workers: Save $3,000–$12,000/Year
+            S-Corp Election for Gig Workers: When It Can Lower Your Tax
           </h1>
       {/* ANSWER-FIRST GEO BLOCK */}
       <div style={{ background:'rgba(232,184,75,0.06)', border:'1px solid rgba(232,184,75,0.2)', borderRadius:8, padding:'20px 24px', margin:'24px 0 16px' }}>
         <div style={{ fontSize:13, fontWeight:700, color:'#e8b84b', marginBottom:10, textTransform:'uppercase' as const, letterSpacing:'0.5px' }}>2026 Tax Summary — S-Corp Guide</div>
         <p style={{ fontSize:14, color:'rgba(255,255,255,0.85)', lineHeight:1.8, margin:0 }}>
-          Gig workers earning $60,000+ net may save $3,000–$8,000/year by electing S-Corp status. You pay yourself a reasonable salary (subject to SE tax) and take remaining profit as a distribution (no SE tax). On $35,000 net baseline: approximately $4,945 SE tax. S-Corp election can cut that significantly. Setup costs $500–$1,500.
+          Depending on profit, salary and costs, an S-Corp election may reduce self-employment tax for gig workers with higher net profit; at lower profits it often does not. You pay yourself a reasonable salary (subject to SE tax) and take remaining profit as a distribution (no SE tax). On $35,000 net baseline: approximately $4,945 SE tax. S-Corp election can cut that significantly. Setup costs $500–$1,500.
         </p>
       </div>
-          <p style={{ color: 'rgba(255,255,255,.6)', fontSize: 14, margin: 0 }}>Updated January 2025 · 10 min read · GigWiseTax.com</p>
+          <p style={{ color: 'rgba(255,255,255,.6)', fontSize: 14, margin: 0 }}>10 min read · GigWiseTax.com</p>
         </div>
       </div>
 
       <div style={{ background: 'rgba(255,255,255,0.03)' }}>
         <div style={s}>
           <div style={{ background: 'rgba(232,184,75,0.1)', border: '1px solid #fde68a', borderRadius: 6, padding: '14px 18px', marginBottom: 24, fontSize: 14, color: '#fcd34d' }}>
-            <strong>Quick Summary:</strong> Gig workers earning $60,000+ in net profit can save $3,000–$12,000/year by electing S-Corp status. The strategy reduces self-employment tax (15.3%) on income above a "reasonable salary." Most gig workers never hear about this until it's too late.
+            <strong>Quick Summary:</strong> An S-Corp election can reduce self-employment tax for gig workers with higher net profit; whether it saves money after costs depends on profit, salary, state taxes and compliance costs. The strategy reduces self-employment tax (15.3%) on income above a "reasonable salary."
           </div>
 
-          <p style={p}>If you're a full-time gig worker earning over $60,000 per year, you're almost certainly overpaying self-employment tax. The SE tax rate is 15.3% — and as a sole proprietor, you pay it on 92.35% of net profit (the Social Security part stops at the annual wage base). An S-Corp election changes that equation dramatically.</p>
+          <p style={p}>If you are a full-time gig worker with a high net profit, you may be able to lower your self-employment tax with an S-Corp election. The SE tax rate is 15.3% — and as a sole proprietor, you pay it on 92.35% of net profit (the Social Security part stops at the annual wage base). An S-Corp election changes that equation dramatically.</p>
 
           <div style={{background:'rgba(232,184,75,0.08)',border:'1px solid rgba(232,184,75,0.25)',borderRadius:8,padding:'16px 20px',marginBottom:28}}>
             <div style={{fontWeight:800,color:'#e8b84b',marginBottom:10,fontSize:13}}>KEY TAKEAWAYS</div>
             <ul style={{margin:0,padding:'0 0 0 18px',fontSize:14,lineHeight:1.9,color:'rgba(255,255,255,0.85)'}}>
-              <li>S-Corp election makes sense when net self-employment income exceeds <strong>$80,000/year</strong></li>
+              <li>S-Corp election makes sense when net self-employment income consistently exceeds roughly <strong>$60,000/year</strong></li>
               <li>S-Corp saves SE tax on the <strong>distribution portion</strong> — only salary is subject to 15.3%</li>
               <li>S-Corp requires paying yourself a <strong>reasonable salary</strong> — IRS scrutinizes low salaries</li>
               <li>Setup costs $500–$2,000 — savings must exceed costs to justify the election</li>
@@ -81,11 +81,11 @@ export default function SCorpGuideBlog() {
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, margin: '16px 0 24px' }}>
             <div style={{ background: 'rgba(178,34,52,0.12)', border: '2px solid #fca5a5', borderRadius: 8, padding: 16 }}>
               <div style={{ fontSize: 13, fontWeight: 800, color: '#B22234', marginBottom: 8 }}>SOLE PROPRIETOR</div>
-              <p style={{ fontSize: 14, color: 'rgba(255,255,255,0.85)', margin: 0, lineHeight: 1.6 }}>$80,000 profit<br/>× 15.3% SE tax<br/>= <strong>$12,240 in SE tax</strong></p>
+              <p style={{ fontSize: 14, color: 'rgba(255,255,255,0.85)', margin: 0, lineHeight: 1.6 }}>$80,000 profit<br/>× 92.35% × 15.3% SE tax<br/>= <strong>$11,304 in SE tax</strong></p>
             </div>
             <div style={{ background: 'rgba(5,150,105,0.12)', border: '2px solid #86efac', borderRadius: 8, padding: 16 }}>
               <div style={{ fontSize: 13, fontWeight: 800, color: '#4ade80', marginBottom: 8 }}>S-CORPORATION</div>
-              <p style={{ fontSize: 14, color: 'rgba(255,255,255,0.85)', margin: 0, lineHeight: 1.6 }}>$40k salary × 15.3% = $6,120<br/>$40k distributions × 0% = $0<br/>= <strong>$6,120 total</strong> (save $6,120)</p>
+              <p style={{ fontSize: 14, color: 'rgba(255,255,255,0.85)', margin: 0, lineHeight: 1.6 }}>$40k salary × 15.3% = $6,120<br/>$40k distributions × 0% = $0<br/>= <strong>$6,120 total</strong> (about $5,184 less than $11,304, before income-tax effects and costs)</p>
             </div>
           </div>
 
@@ -99,7 +99,7 @@ export default function SCorpGuideBlog() {
             { n: 2, title: 'File IRS Form 2553', body: 'This is the S-Corp election form. File within 75 days of your LLC formation date, OR by March 15 for the current tax year. File at IRS.gov or mail to your regional IRS service center. It\'s free.' },
             { n: 3, title: 'Set Up Payroll for Your Salary', body: 'You must pay yourself a "reasonable salary" via payroll. Use Gusto (~$49/month) or ADP. You\'ll receive a W-2 each year from your own company. This triggers payroll taxes — but only on the salary portion.' },
             { n: 4, title: 'Determine Your Reasonable Salary', body: 'The IRS requires S-Corp owners to pay themselves a "reasonable salary" — what you\'d pay someone else to do your work. Most gig workers use 40–60% of net profit. Too low a salary is an audit red flag.' },
-            { n: 5, title: 'File Form 1120-S Annually', body: 'S-Corps file their own tax return (Form 1120-S) each year. You\'ll also receive a K-1 showing your share of profits. Hire a CPA for this — cost is typically $1,500–$2,500/year, but the tax savings far exceed this.' },
+            { n: 5, title: 'File Form 1120-S Annually', body: 'S-Corps file their own tax return (Form 1120-S) each year. You\'ll also receive a K-1 showing your share of profits. Hire a CPA for this — cost is typically $1,500–$2,500/year, but whether the savings exceed this depends on your profit.' },
           ].map(step => (
             <div key={step.n} style={{ display: 'flex', gap: 16, marginBottom: 20, paddingBottom: 20, borderBottom: '1px solid rgba(255,255,255,0.07)' }}>
               <div style={{ width: 32, height: 32, background: '#B22234', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontWeight: 900, fontSize: 14, flexShrink: 0 }}>{step.n}</div>
@@ -110,7 +110,7 @@ export default function SCorpGuideBlog() {
             </div>
           ))}
 
-          <div style={warn}> <strong>Important deadlines:</strong> To elect S-Corp status for 2025, you must file Form 2553 by March 15, 2025 (for existing entities) or within 75 days of forming a new LLC. Missing the deadline means waiting until 2026.</div>
+          <div style={warn}> <strong>Important deadlines:</strong> To elect S-Corp status effective for a tax year, file Form 2553 no later than 2 months and 15 days after that tax year begins (March 15 for a calendar-year entity), or at any time during the preceding tax year. A new entity has 2 months and 15 days from the start of its first tax year. Missing the deadline usually means waiting until the next tax year, although the IRS offers late-election relief in some cases (Rev. Proc. 2013-30).</div>
 
           <div style={{ background: '#1e2d5a', borderRadius: 8, padding: 24, margin: '32px 0', textAlign: 'center' as const }}>
             <div style={{ color: '#e8b84b', fontSize: 12, fontWeight: 700, letterSpacing: 1, marginBottom: 8 }}>CALCULATE YOUR S-CORP SAVINGS</div>
