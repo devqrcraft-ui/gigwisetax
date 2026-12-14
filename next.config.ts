@@ -7,6 +7,14 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // ── promo redirect layer /go/* (videos, Pinterest, link-in-bio) ──
+      { source: '/go', destination: '/', permanent: false },
+      { source: '/go/etsy', destination: 'https://www.etsy.com/shop/GigLedgerLoop', permanent: false },
+      { source: '/go/shop', destination: 'https://www.etsy.com/shop/GigLedgerLoop', permanent: false },
+      { source: '/go/listing', destination: 'https://www.etsy.com/listing/4638521611/irregular-income-budget-spreadsheet-for', permanent: false },
+      { source: '/go/budget', destination: 'https://www.etsy.com/listing/4638521611/irregular-income-budget-spreadsheet-for', permanent: false },
+      { source: '/go/spreadsheet', destination: 'https://www.etsy.com/listing/4638521611/irregular-income-budget-spreadsheet-for', permanent: false },
+      { source: '/go/:slug+', destination: '/', permanent: false },
       // ── /calculators duplicates → platform pages ──
       { source: '/calculators/:platform(doordash|uber|etsy|onlyfans|instacart|airbnb|amazon-flex|lyft|fiverr|upwork|rover)/:state', destination: '/:platform/:state', permanent: true },
       // ── -2026 URL aliases ──
