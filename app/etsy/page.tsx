@@ -143,6 +143,9 @@ export default function PlatformPage({ params }: { params: { platform: string } 
               Get your quarterly estimated payment schedule with Google Calendar export. No signup required — results are instant.
               Powered by the <a href="/" style={{ color: 'rgba(255,255,255,.75)', fontWeight: 700 }}>GigWiseTax main calculator</a> — SE tax + federal + all 50 states + DC.
             </p>
+            <p style={{ color: 'rgba(255,255,255,.55)', fontSize: 14, lineHeight: 1.8, paddingLeft: 16, maxWidth: 780, margin: '0 0 14px' }}>
+              Selling uneven months on Etsy? Watch the weekly-pay budget tour on YouTube — <a href="https://youtu.be/6gumH58KcTI" target="_blank" rel="noopener" style={{ color: '#e8b84b', fontWeight: 700 }}>Irregular Income Budget: Get Paid Weekly</a> — or get the spreadsheet via <a href="/go/etsy" style={{ color: '#e8b84b', fontWeight: 700 }}>GigLedgerLoop on Etsy</a>.
+            </p>
             <div style={{ paddingLeft: 16, display: 'flex', gap: 8, flexWrap: 'wrap' as const }}>
               {[' IRS Schedule SE', ' All 50 States + DC', ' No Signup', ` 2026 Tax Rules`, platform.badge ? `▸ ${platform.badge}` : ' Instant Results'].filter(Boolean).map(b => (
                 <span key={b} style={{ background: 'rgba(255,255,255,.07)', border: '1px solid rgba(255,255,255,.12)', borderRadius: 3, padding: '4px 10px', fontSize: 11, color: 'rgba(255,255,255,.55)', fontWeight: 500 }}>{b}</span>

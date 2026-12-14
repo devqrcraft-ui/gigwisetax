@@ -43,6 +43,15 @@ export default function Page() {
         </section>
 
         <section style={{maxWidth:'960px',margin:'0 auto',padding:'0 16px 20px'}}>
+          <h2 style={{fontSize:'clamp(18px,3vw,24px)',fontWeight:800,color:'#a5b4fc',marginBottom:'8px'}}>Watch: GigWiseTax on YouTube</h2>
+          <p style={{fontSize:'14px',lineHeight:1.7,opacity:0.8,margin:'0 0 12px'}}>The 45-second tour: how 1099 tax stacks up, every major platform, all 50 states + DC, and the four quarterly dates. Budgeting uneven gig income? The weekly-pay spreadsheet tour is linked too.</p>
+          <div style={{display:'flex',gap:'10px',flexWrap:'wrap'}}>
+            <a href="https://youtu.be/9fuxyllYqwk" target="_blank" rel="noopener" style={{display:'inline-block',padding:'10px 18px',borderRadius:'8px',background:'#e8b84b',color:'#07111F',fontWeight:800,fontSize:'14px',textDecoration:'none'}}>▶ Watch the 45-second tour</a>
+            <a href="https://youtu.be/6gumH58KcTI" target="_blank" rel="noopener" style={{display:'inline-block',padding:'10px 18px',borderRadius:'8px',border:'1px solid rgba(232,184,75,0.5)',color:'#e8b84b',fontWeight:700,fontSize:'14px',textDecoration:'none'}}>Weekly-pay budget spreadsheet (Etsy shop)</a>
+          </div>
+        </section>
+
+        <section style={{maxWidth:'960px',margin:'0 auto',padding:'0 16px 20px'}}>
           <h2 style={{fontSize:'clamp(18px,3vw,24px)',fontWeight:800,color:'#a5b4fc',marginBottom:'8px'}}>Frequently Asked Questions — Gig Worker Taxes 2026</h2>
           <div style={{display:'flex',flexDirection:'column',gap:'10px'}}>
             <div><h3 style={{fontSize:'16px',fontWeight:700,color:'#c7d2fe',marginBottom:'6px'}}>How much self-employment tax do gig workers pay in 2026?</h3><p style={{fontSize:'14px',lineHeight:1.7,opacity:0.8,margin:0}}>For Schedule C self-employment income, SE tax is generally calculated using 92.35% of net earnings and the Social Security and Medicare rates. Tax treatment can differ for rental and other income; this calculator does not classify income.</p></div>
