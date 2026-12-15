@@ -68,7 +68,6 @@ export default function RootLayout({ children }: { children: React.ReactNode } )
               <a href="/contact">Contact</a>
               <a href="/privacy">Privacy</a>
               <a href="/terms">Terms</a>
-              <a href="https://youtu.be/9fuxyllYqwk" target="_blank" rel="noopener">Video Tour</a>
             </nav>
             <div className="gw-foot-sites">
               <span>Our sites:</span>
