@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import BehindOnTaxes from '@/app/components/BehindOnTaxes'
+import ShopCTA from '@/app/components/ShopCTA'
 import { estimateTaxForState } from '@/lib/tax-rules'
 import PartnerCTA from '@/app/PartnerCTA'
 import ResultActions from '@/app/components/ResultActions'
@@ -242,6 +243,7 @@ export default function GigCalculator({
         <div style={{ fontSize: 14, color: '#8fa8c8', marginBottom: 14, lineHeight: 1.6 }}>Compare the best tax software for gig workers in 2026 and see which saves you the most.</div>
         <a href="/blog/best-tax-software-for-gig-workers-2026" style={{ display: 'inline-block', background: '#e8b84b', color: '#07111F', fontWeight: 800, fontSize: 14, padding: '10px 20px', borderRadius: 8, textDecoration: 'none' }}>See recommended tax software →</a>
       </div>
+      <ShopCTA product="delivery" page="doordash" />
       <style>{`
         @media(max-width:960px){
           .results-row{grid-template-columns:1fr 1fr!important}

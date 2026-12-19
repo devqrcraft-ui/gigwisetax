@@ -14,6 +14,9 @@ const nextConfig: NextConfig = {
       { source: '/go/listing', destination: 'https://www.etsy.com/listing/4638521611/irregular-income-budget-spreadsheet-for', permanent: false },
       { source: '/go/budget', destination: 'https://www.etsy.com/listing/4638521611/irregular-income-budget-spreadsheet-for', permanent: false },
       { source: '/go/spreadsheet', destination: 'https://www.etsy.com/listing/4638521611/irregular-income-budget-spreadsheet-for', permanent: false },
+      { source: '/go/delivery-tracker', destination: 'https://www.etsy.com/listing/4640721006/delivery-driver-income-tracker-2027?utm_source=gigwisetax&utm_medium=site&utm_campaign=delivery-tracker', permanent: false },
+      { source: '/go/invoice-tracker', destination: 'https://www.etsy.com/listing/4643993086/freelancer-invoice-tracker-quarterly-tax?utm_source=gigwisetax&utm_medium=site&utm_campaign=invoice-tracker', permanent: false },
+      { source: '/go/tax-organizer', destination: 'https://www.etsy.com/listing/4643997210/tax-organizer-spreadsheet-2027-annual-tax-prep?utm_source=gigwisetax&utm_medium=site&utm_campaign=tax-organizer', permanent: false },
       { source: '/go/:slug+', destination: '/', permanent: false },
       // ── /calculators duplicates → platform pages ──
       { source: '/calculators/:platform(doordash|uber|etsy|onlyfans|instacart|airbnb|amazon-flex|lyft|fiverr|upwork|rover)/:state', destination: '/:platform/:state', permanent: true },
